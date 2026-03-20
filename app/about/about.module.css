@@ -1,0 +1,91 @@
+.wrap { min-height: 100vh; background: var(--white); }
+.topbar { background: var(--slate); color: rgba(255,255,255,0.6); font-size: 12.5px; padding: 8px 0; }
+.topbarInner { max-width: 1120px; margin: 0 auto; padding: 0 40px; display: flex; justify-content: space-between; align-items: center; }
+.topbarRight { display: flex; gap: 24px; }
+.topbar a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.15s; }
+.topbar a:hover { color: white; }
+.header { background: white; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+.headerInner { max-width: 1120px; margin: 0 auto; padding: 18px 40px; display: flex; align-items: center; justify-content: space-between; }
+.logo img { height: 48px; width: auto; }
+.nav { display: flex; align-items: center; gap: 36px; }
+.nav a { font-size: 14px; font-weight: 500; color: var(--slate); text-decoration: none; transition: color 0.15s; }
+.nav a:hover { color: var(--accent); }
+.nav a.active { color: var(--accent); font-weight: 600; }
+.btnQuote { background: var(--accent); color: white !important; padding: 10px 24px; border-radius: 4px; font-weight: 600 !important; font-size: 13.5px !important; transition: background 0.15s !important; text-decoration: none; }
+.btnQuote:hover { background: var(--accent-h) !important; }
+
+.pageHero { background: var(--slate); padding: 80px 40px; text-align: center; }
+.heroInner { max-width: 640px; margin: 0 auto; }
+.tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 20px; }
+.pageHero h1 { font-family: var(--font-serif); font-size: clamp(32px, 5vw, 52px); color: white; line-height: 1.1; margin-bottom: 18px; letter-spacing: -0.01em; }
+.pageHero p { font-size: 17px; color: rgba(255,255,255,0.55); font-weight: 300; line-height: 1.65; }
+
+.section { padding: 88px 0; }
+.sectionAlt { background: var(--off-white); }
+.container { max-width: 1120px; margin: 0 auto; padding: 0 40px; }
+.label { font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); display: block; margin-bottom: 12px; }
+.centerTitle { font-family: var(--font-serif); font-size: clamp(28px, 3.5vw, 40px); color: var(--slate); text-align: center; line-height: 1.15; margin-bottom: 48px; letter-spacing: -0.01em; }
+
+.missionGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.missionContent h2 { font-family: var(--font-serif); font-size: clamp(26px, 3vw, 36px); color: var(--slate); line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.01em; }
+.missionContent p { font-size: 16px; color: var(--muted); line-height: 1.75; margin-bottom: 16px; }
+.btnPrimary { display: inline-block; background: var(--accent); color: white; padding: 13px 32px; border-radius: 4px; font-size: 14px; font-weight: 700; text-decoration: none; transition: background 0.15s, transform 0.15s; margin-top: 8px; }
+.btnPrimary:hover { background: var(--accent-h); transform: translateY(-1px); }
+.missionStats { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.stat { background: white; border: 1px solid var(--border); border-radius: 6px; padding: 28px 24px; text-align: center; border-top: 3px solid var(--accent); }
+.statNum { font-family: var(--font-serif); font-size: 40px; color: var(--slate); line-height: 1; margin-bottom: 8px; }
+.statLabel { font-size: 13px; color: var(--muted); font-weight: 500; }
+
+.storyGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
+.storyGrid h2 { font-family: var(--font-serif); font-size: clamp(26px, 3vw, 36px); color: var(--slate); line-height: 1.15; margin-bottom: 20px; letter-spacing: -0.01em; }
+.storyGrid p { font-size: 16px; color: var(--muted); line-height: 1.75; margin-bottom: 14px; }
+.timeline { display: flex; flex-direction: column; gap: 0; }
+.timelineItem { display: flex; gap: 20px; padding-bottom: 24px; position: relative; }
+.timelineItem::before { content: ''; position: absolute; left: 44px; top: 28px; bottom: 0; width: 1px; background: var(--border); }
+.timelineItem:last-child::before { display: none; }
+.timelineYear { width: 56px; height: 28px; background: var(--slate); color: white; border-radius: 4px; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; letter-spacing: 0.04em; }
+.timelineText { font-size: 14px; color: var(--muted); line-height: 1.6; padding-top: 4px; }
+
+.pillarsGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.pillar { background: var(--off-white); border-radius: 6px; padding: 32px 24px; text-align: center; border-bottom: 3px solid var(--border); transition: border-color 0.2s; }
+.pillar:hover { border-bottom-color: var(--accent); }
+.pillarIcon { font-size: 36px; margin-bottom: 16px; display: block; }
+.pillar h3 { font-size: 16px; font-weight: 700; color: var(--slate); margin-bottom: 10px; }
+.pillar p { font-size: 14px; color: var(--muted); line-height: 1.65; }
+
+.teamGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 48px; }
+.teamCard { background: white; border: 1px solid var(--border); border-radius: 6px; padding: 32px 28px; text-align: center; }
+.teamAvatar { width: 80px; height: 80px; border-radius: 50%; overflow: hidden; margin: 0 auto 16px; background: var(--off-white); }
+.teamAvatar img { width: 100%; height: 100%; object-fit: cover; }
+.teamCard h3 { font-size: 18px; font-weight: 700; color: var(--slate); margin-bottom: 4px; }
+.teamRole { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+.teamCard p { font-size: 14px; color: var(--muted); line-height: 1.7; }
+.pullQuote { text-align: center; font-family: var(--font-serif); font-size: 24px; color: var(--slate); font-style: italic; max-width: 520px; margin: 0 auto; padding: 32px; background: var(--off-white); border-radius: 6px; border-left: 4px solid var(--accent); text-align: left; }
+.pullQuote cite { display: block; font-size: 14px; font-style: normal; color: var(--muted); margin-top: 12px; font-family: var(--font-sans); }
+
+.ctaSection { background: var(--slate); padding: 88px 0; text-align: center; }
+.ctaSection h2 { font-family: var(--font-serif); font-size: clamp(28px, 4vw, 44px); color: white; margin-bottom: 12px; letter-spacing: -0.01em; }
+.ctaSection p { font-size: 17px; color: rgba(255,255,255,0.5); margin-bottom: 36px; }
+.ctaActions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; align-items: center; }
+.btnCta { display: inline-block; background: var(--accent); color: white; padding: 14px 36px; border-radius: 4px; font-size: 15px; font-weight: 700; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+.btnCta:hover { background: var(--accent-h); transform: translateY(-2px); color: white; }
+.btnLight { display: inline-block; background: transparent; border: 1.5px solid rgba(255,255,255,0.3); color: rgba(255,255,255,0.7); padding: 13px 30px; border-radius: 4px; font-size: 14px; font-weight: 500; text-decoration: none; transition: border-color 0.15s, color 0.15s; }
+.btnLight:hover { border-color: rgba(255,255,255,0.7); color: white; }
+
+.footer { background: #141820; padding: 24px 0; }
+.footerInner { max-width: 1120px; margin: 0 auto; padding: 0 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 12px; color: rgba(255,255,255,0.25); }
+.footerLinks { display: flex; gap: 20px; }
+.footerLinks a { color: rgba(255,255,255,0.35); text-decoration: none; transition: color 0.15s; }
+.footerLinks a:hover { color: rgba(255,255,255,0.7); }
+
+@media (max-width: 900px) {
+  .missionGrid, .storyGrid { grid-template-columns: 1fr; gap: 48px; }
+  .pillarsGrid { grid-template-columns: 1fr 1fr; }
+  .teamGrid { grid-template-columns: 1fr; }
+  .missionStats { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .pillarsGrid { grid-template-columns: 1fr 1fr; }
+  .nav { display: none; }
+  .topbarInner { flex-direction: column; gap: 4px; text-align: center; }
+}
