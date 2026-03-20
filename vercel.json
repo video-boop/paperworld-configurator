@@ -1,1 +1,10 @@
-{"framework":"nextjs","buildCommand":"npm run build","installCommand":"npm install","outputDirectory":".next"}
+{
+  "name": "paperworld-configurator",
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "env": {
+    "DYNAMIC_MOCKUPS_API_KEY": "@dynamic-mockups-api-key",
+    "RESEND_API_KEY": "@resend-api-key"
+  }
+}
